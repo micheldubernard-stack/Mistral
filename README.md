@@ -1,0 +1,21 @@
+# Rapport d'analyse — Effondrement des bâtiments n° 42 et n° 44 (12-nov-2022)
+
+**v3** — le prompt 1 du rapport a été remplacé par la version corrigée fournie par l'utilisateur
+(ajout : filet de protection vert présent uniquement sur les étages et non au RDC ; source des vues = caméra **DAB EXT** du 12/11/2022, 09:03:44 et 09:10:42, dont une annotée).
+
+## Contenu
+- `rapport_eboulement_42_44.docx` — rapport Word complet (v3) : les **4 prompts encadrés** (bordure rouge, dont le prompt 1 dans sa version corrigée), **14 photos embarquées** (3 vues judas + 2 Street View + 9 pages du PDF du 01.12.26), historique complet des analyses (méthodologie, mesures quantitatives, tableau comparatif 42 vs 44), conclusion et limites.
+- `photos/` — toutes les photos en pleine résolution :
+  - `avant_eboulement_0903.jpg`, `apres_eboulement_0910.jpg`, `precision_trait_rouge_0903.jpg` (caméra DAB EXT, 12-nov-22 09:03:44 / 09:10:42)
+  - `facade_complete_42_streetview.jpg`, `degats_des_eaux_42_streetview.jpg` (Street View annotées, filigrane mai 2021)
+  - `pdf_01.12.26_page01..09.jpg` — les 9 pages du PDF « 01.12.26 photographies 44.42 » (site en ruine, marques manuscrites 42/44, phase de déblai)
+
+## Conclusion
+Le **bâtiment n° 42 (gauche du trait rouge) est l'initiateur** de l'effondrement et le **n° 44 a été entraîné** :
+- caméra DAB EXT : 87 % du panache de poussière côté 42 (09:10:42 vs 09:03:44), origine x ≈ 44–57 %, changement structurel max à x ≈ 49–64 % (gauche du trait rouge à x ≈ 66–67 %) ; filet vert uniquement aux étages (0 px vert au RDC sur les 3 vues) ;
+- photos antérieures : fissure ouverte en tête de mur mitoyen + dégâts des eaux chroniques (2e étage) côté 42 ; porte « couloir Bat 44 » au RDC du 42 = couplage mécanique ;
+- PDF du 01.12.26 (déblai) : vide central entre mitoyens 42/44, mur côté **42** le plus rasé, gravats plus denses côté 42 (pages 8/9).
+
+## Synthèse à part (multi-IA)
+- `synthese_multi_IA_eboulement_42_44.docx` — **document autonome** : synthèse comparative des conclusions des 3 IA (Byr, Kimi, Mistral) à partir des 3 rapports fournis, avec tableau comparatif, points de convergence, résolution de la divergence d'orientation, conclusion synthétique défendable (« le 42 a initié au droit du mur mitoyen du RDC, le 44 a été entraîné ») et pistes de consolidation.
+- `sources/` — les 3 PDF de conclusions d'IA analysées (Byr 13 p., Kimi 10 p., Mistral 17 p.).
