@@ -19,3 +19,7 @@ Le **bâtiment n° 42 (gauche du trait rouge) est l'initiateur** de l'effondreme
 ## Synthèse à part (multi-IA)
 - `synthese_multi_IA_eboulement_42_44.docx` — **document autonome** : synthèse comparative des conclusions des 3 IA (Byr, Kimi, Mistral) à partir des 3 rapports fournis, avec tableau comparatif, points de convergence, résolution de la divergence d'orientation, conclusion synthétique défendable (« le 42 a initié au droit du mur mitoyen du RDC, le 44 a été entraîné ») et pistes de consolidation.
 - `sources/` — les 3 PDF de conclusions d'IA analysées (Byr 13 p., Kimi 10 p., Mistral 17 p.).
+
+## Avis + synthèse globale (documents Gemini & rapport Besson–Fourgnaud)
+- `avis_synthese_globale_IA_42_44.docx` — avis critique sur les 4 synthèses fournies (analyse Gemini, synthèses 3 et 4 IA, audit Besson–Fourgnaud), leurs faiblesses (2 clichés fixes dont 1 composite, recalage 65–68 % vs 75,5 %, photos annotées de seconde main, aucune modélisation structurelle), et la **synthèse globale** : 4/4 IA convergent → n° 42 initiateur le plus probable au droit du mur mitoyen du RDC, n° 44 entraîné ; thèse « cause exclusive au 44 » (Pièce 36) rejetée.
+- `sources/` contient aussi les 4 DOCX fournis (Gemini + synthèses + audit B&F).
