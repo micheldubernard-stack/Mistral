@@ -1,6 +1,6 @@
 # Rapport d'analyse — Effondrement des bâtiments n° 42 et n° 44 (12-nov-2022)
 
-**v4** — rapport corrigé selon les annotations de l'utilisateur : prompt 1 restauré et ré-encadré (version corrigée : filet vert étages/RDC, caméra DAB EXT 12/11/2022), terminologie « filet » appliquée partout, dates cohérentes (photos Street View = **2021**, filigrane mai 2021) ; vérification croisée ajoutée (0 pixel vert au RDC)
+**v5** — prompt 1 version corrigée définitive (« du filet », camion masquant les n° 38 & 40 à 9h10:42) ; **v4** — rapport corrigé selon les annotations de l'utilisateur : prompt 1 restauré et ré-encadré (version corrigée : filet vert étages/RDC, caméra DAB EXT 12/11/2022), terminologie « filet » appliquée partout, dates cohérentes (photos Street View = **2021**, filigrane mai 2021) ; vérification croisée ajoutée (0 pixel vert au RDC)
 (ajout : filet de protection vert présent uniquement sur les étages et non au RDC ; source des vues = caméra **DAB EXT** du 12/11/2022, 09:03:44 et 09:10:42, dont une annotée).
 
 ## Contenu
