@@ -29,3 +29,7 @@ Le **bâtiment n° 42 (gauche du trait rouge) est l'initiateur** de l'effondreme
 - **Formule du score global** : Score = Σ(ordre_i × proba_i) / Σ(ordre_i) — moyenne des probabilités pondérée par l'ordre (poids = ordre/100).
 - **Résultats : n° 42 = 45,9 % vs n° 44 = 43,0 %** (robuste sans l'argument de tête : 46,0 % vs 42,6 %). Scores proches de 50 % car beaucoup d'arguments sont neutres (communs) ; la supériorité du 42 tient à ses arguments propres (devanture commerciale/trumeau, bois dégradés côté 42, mode de ruine, contradictions du scénario 44, pathologies hydriques mai 2021).
 - `sources/G5rNusYr-tableaux_arguments_42_44.xlsx` — inventaire d'arguments fourni (brouillon de départ).
+
+## Argumentaire + calculs + courbes + conclusions (docx)
+- `argumentaire_calculs_conclusions_42_44.docx` — argumentaire 42 vs 44, **méthodologie expliquée** (score = Σ(ordre×proba)/Σ(ordre), poids = ordre/100 ; robustesse sans l'argument de tête ; sensibilité), **5 courbes** (probas par argument, nuage ordre×proba, Pareto des contributions, scores globaux, sensibilité), et **conclusions sur la valeur des arguments** (A2/A4/A5/A7 discriminants pour le 42 ; A1/B1, A8/B4, A11/B5 neutres ; A19/A20/B6/B9/B12 faibles ou réfutés). Résultat : **42 = 45,9 % vs 44 = 43,0 %**, robuste (46,0 vs 42,6 sans le top-1), mais conditionné à A2+A4+A5+A7 (sans eux : 42,5 % < 43,0 %).
+- `charts/` — les 5 courbes en PNG.
