@@ -23,3 +23,9 @@ Le **bâtiment n° 42 (gauche du trait rouge) est l'initiateur** de l'effondreme
 ## Avis + synthèse globale (documents Gemini & rapport Besson–Fourgnaud)
 - `avis_synthese_globale_IA_42_44.docx` — avis critique sur les 4 synthèses fournies (analyse Gemini, synthèses 3 et 4 IA, audit Besson–Fourgnaud), leurs faiblesses (2 clichés fixes dont 1 composite, recalage 65–68 % vs 75,5 %, photos annotées de seconde main, aucune modélisation structurelle), et la **synthèse globale** : 4/4 IA convergent → n° 42 initiateur le plus probable au droit du mur mitoyen du RDC, n° 44 entraîné ; thèse « cause exclusive au 44 » (Pièce 36) rejetée.
 - `sources/` contient aussi les 4 DOCX fournis (Gemini + synthèses + audit B&F).
+
+## Analyse comparative par tableaux d'arguments + scores globaux
+- `tableaux_arguments_42_44_completes.xlsx` — **Tableau A** (23 arguments pour le n° 42) et **Tableau B** (15 arguments pour le n° 44), colonnes : ordre d'importance (100 = max), argument, probabilité %, observations (source/justification/réserves), triés par ordre décroissant + feuille « Comparaison ».
+- **Formule du score global** : Score = Σ(ordre_i × proba_i) / Σ(ordre_i) — moyenne des probabilités pondérée par l'ordre (poids = ordre/100).
+- **Résultats : n° 42 = 45,9 % vs n° 44 = 43,0 %** (robuste sans l'argument de tête : 46,0 % vs 42,6 %). Scores proches de 50 % car beaucoup d'arguments sont neutres (communs) ; la supériorité du 42 tient à ses arguments propres (devanture commerciale/trumeau, bois dégradés côté 42, mode de ruine, contradictions du scénario 44, pathologies hydriques mai 2021).
+- `sources/G5rNusYr-tableaux_arguments_42_44.xlsx` — inventaire d'arguments fourni (brouillon de départ).
